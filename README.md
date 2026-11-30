@@ -11,3 +11,9 @@ For this I ended up using RStudio to for the assignment and used the Armed Force
 ## Results
 
 Fot the assignment I learned how to organize the data by different categories and give the information in a readable way. I think I can use these skillsto future data analysis projects.
+
+## Contact
+
+If you need to contact me for any means please use my email:
+
+Email: ppb5364@psu.edu
