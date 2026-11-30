@@ -1,0 +1,4 @@
+In this directory, there is only one file with data in CSV format called ArmedForcesRanks_1.csv. 
+There are data on military ranks, armed forces branches, sex, pay grades, and frequencies. 
+This data will be analyzed in the context of STAT184 Assignment 3.2. 
+The main goal of this directory is to store data that will be needed to execute the R script.
